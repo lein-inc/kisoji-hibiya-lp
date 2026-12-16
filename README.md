@@ -9,3 +9,8 @@
 - 公開: https://lein-inc.github.io/kisoji-hibiya-lp/v2/ （pw 同じ）
 - 生成元: `~/Desktop/claude_data/kisoji_hibiya_lp/site_v2/`（`python3 build.py --preview` → `preview/index.html` を `src_v2/index.html` にコピー）
 - 暗号化: 上のコマンドの `src/index.html -d .` を `src_v2/index.html -d v2` に、`--template-title` を "木曽路 日比谷別邸 — LP 確認用 v2" に変えて実行（v2/fonts/ は fonts/ のコピー）
+
+## v3（2026-12-16〜 ドリンクメニュー30品・本撮影写真・地図差替え版）
+- 公開: https://lein-inc.github.io/kisoji-hibiya-lp/v3/ （pw 同じ）
+- 生成元: `~/Desktop/claude_data/kisoji_hibiya_lp/site_v3/`（`python3 build.py --preview` → `preview/index.html` を `src_v3/index.html` にコピー）
+- 暗号化: v1 のコマンドの `src/index.html -d .` を `src_v3/index.html -d v3` に、`--template-title` を "木曽路 日比谷別邸 — LP 確認用 v3" に変えて実行（v3/fonts/ は fonts/ のコピー）
